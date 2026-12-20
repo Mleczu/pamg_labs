@@ -225,7 +225,7 @@ class _MapPageState extends State<MapPage> {
               if (showOrtofoto)
                 TileLayer(
                   wmsOptions: WMSTileLayerOptions(
-                    baseUrl: 'https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution',
+                    baseUrl: 'https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?',
                     layers: const ['Raster'],
                     format: 'image/jpeg',
                     transparent: false,

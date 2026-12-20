@@ -204,6 +204,7 @@ class _RouteDetailsPageState extends State<RouteDetailsPage> {
         } else {
           averageSpeed = 0.0;
         }
+        distance = totalDistance;
 
         if (!mounted) return;
 
